@@ -33,7 +33,7 @@ export default function decorate(block) {
   const backgroundStyle = config.backgroundstyle ?? rowVal(6) ?? 'default';
   const textOverlayValue = (config.textoverlay ?? block.querySelector('[data-aue-prop="textoverlay"]')?.textContent?.trim() ?? rowVal(16) ?? 'false').toString().toLowerCase();
   const textOverlayEnabled = textOverlayValue === 'true';
-  const backgroundColor = (config.backgroundcolor ?? block.querySelector('[data-aue-prop="backgroundcolor"]')?.textContent?.trim() ?? '').toString().trim();
+  const backgroundColor = (config.backgroundcolor ?? block.querySelector('[data-aue-prop="backgroundcolor"]')?.textContent?.trim() ?? rowVal(7) ?? '').toString().trim();
   if (backgroundColor) {
     const hex = /^[0-9a-fA-F]{3}$|^[0-9a-fA-F]{6}$/.test(backgroundColor) ? `#${backgroundColor}` : backgroundColor;
     block.style.backgroundColor = hex;
@@ -96,16 +96,13 @@ export default function decorate(block) {
   ], VERTICAL_ALIGNMENT_VALUES) ?? 'middle';
   block.classList.add(`hero--verticalalignment-${verticalAlignment}`);
 
-  const isFullWidth = config.isfullwidth === 'true' || config.isfullwidth === true || rowVal(9) === 'true';
+  const isFullWidth = config.isfullwidth === 'true' || config.isfullwidth === true || rowVal(10) === 'true';
   if (isFullWidth) {
     block.classList.add('hero--fullwidth');
   }
 
   /* Height: read from data-aue-prop first so UE value is used regardless of row order */
-  let heightVal = (config.height ?? block.querySelector('[data-aue-prop="height"]')?.textContent?.trim() ?? rowVal(10) ?? rowVal(11))?.toString?.()?.trim();
-  if (heightVal === 'false' || heightVal === 'true') {
-    heightVal = rowVal(11)?.toString?.()?.trim();
-  }
+  let heightVal = (config.height ?? block.querySelector('[data-aue-prop="height"]')?.textContent?.trim() ?? rowVal(11))?.toString?.()?.trim();
   if (heightVal) {
     if (/^\d+$/.test(heightVal)) heightVal = `${heightVal}px`;
     block.style.minHeight = heightVal;
@@ -125,7 +122,7 @@ export default function decorate(block) {
   };
 
   /* Text color: from data-aue-prop, or from a[href="#..."] (UE often stores color in link field), or row */
-  let textColorRaw = (config.color ?? block.querySelector('[data-aue-prop="color"]')?.textContent?.trim() ?? rowVal(11))?.toString?.().trim() ?? '';
+  let textColorRaw = (config.color ?? block.querySelector('[data-aue-prop="color"]')?.textContent?.trim() ?? rowVal(12))?.toString?.().trim() ?? '';
   if (!textColorRaw) {
     const hexLink = block.querySelector('a[href^="#"]');
     const href = hexLink?.getAttribute('href')?.trim() || '';
@@ -157,6 +154,13 @@ export default function decorate(block) {
       }
       window.location.href = normalizeAemPath(sectionLinkRaw);
     });
+  }
+
+  /* Custom class: the hero rows are single-cell, so the generic reader in aem.js cannot see it */
+  const customClasses = String(config['custom-class'] ?? rowVal(15) ?? '').split(/[\s,]+/).filter(Boolean);
+  if (customClasses.length) {
+    block.dataset.blockCustomClass = customClasses.join(' ');
+    customClasses.forEach((c) => block.classList.add(c));
   }
 
   const ctaLink = block.querySelector('p.button-container a, .button-container a');
