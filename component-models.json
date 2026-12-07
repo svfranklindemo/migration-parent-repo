@@ -138,17 +138,50 @@
         "valueType": "string",
         "description": "Preset the mobile app applies to this screen",
         "options": [
-          { "name": "Basic", "value": "basic" },
-          { "name": "Product", "value": "product" },
-          { "name": "Category", "value": "category" },
-          { "name": "User Details", "value": "userDetails" },
-          { "name": "Login", "value": "login" },
-          { "name": "Registration", "value": "registration" },
-          { "name": "Web View", "value": "webView" },
-          { "name": "Cart", "value": "cart" },
-          { "name": "Checkout", "value": "checkout" },
-          { "name": "Review Order", "value": "reviewOrder" },
-          { "name": "Article", "value": "article" }
+          {
+            "name": "Basic",
+            "value": "basic"
+          },
+          {
+            "name": "Product",
+            "value": "product"
+          },
+          {
+            "name": "Category",
+            "value": "category"
+          },
+          {
+            "name": "User Details",
+            "value": "userDetails"
+          },
+          {
+            "name": "Login",
+            "value": "login"
+          },
+          {
+            "name": "Registration",
+            "value": "registration"
+          },
+          {
+            "name": "Web View",
+            "value": "webView"
+          },
+          {
+            "name": "Cart",
+            "value": "cart"
+          },
+          {
+            "name": "Checkout",
+            "value": "checkout"
+          },
+          {
+            "name": "Review Order",
+            "value": "reviewOrder"
+          },
+          {
+            "name": "Article",
+            "value": "article"
+          }
         ]
       },
       {
@@ -158,10 +191,22 @@
         "value": "",
         "valueType": "string",
         "options": [
-          { "name": "None", "value": "" },
-          { "name": "Product View", "value": "commerce.productViews" },
-          { "name": "Category View", "value": "commerce.categoryViews" },
-          { "name": "Custom", "value": "custom" }
+          {
+            "name": "None",
+            "value": ""
+          },
+          {
+            "name": "Product View",
+            "value": "commerce.productViews"
+          },
+          {
+            "name": "Category View",
+            "value": "commerce.categoryViews"
+          },
+          {
+            "name": "Custom",
+            "value": "custom"
+          }
         ]
       },
       {
@@ -1742,7 +1787,12 @@
         "name": "mobilebuttonvariant",
         "label": "Button Variant",
         "condition": {
-          "==": [{ "var": "mobileshowbutton" }, true]
+          "==": [
+            {
+              "var": "mobileshowbutton"
+            },
+            true
+          ]
         },
         "options": [
           {
@@ -4463,8 +4513,22 @@
         "value": "overlay",
         "condition": {
           "or": [
-            { "==": [ { "var": "herolayout" }, "image-left" ] },
-            { "==": [ { "var": "herolayout" }, "image-right" ] }
+            {
+              "==": [
+                {
+                  "var": "herolayout"
+                },
+                "image-left"
+              ]
+            },
+            {
+              "==": [
+                {
+                  "var": "herolayout"
+                },
+                "image-right"
+              ]
+            }
           ]
         },
         "description": "How the app shows the hero when its layout is Image Left or Image Right. Defaults to image and text overlay.",
@@ -8212,11 +8276,11 @@
               },
               {
                 "name": "$1,234.21",
-                "value": "\u00a4#,##0.00"
+                "value": "¤#,##0.00"
               },
               {
                 "name": "$1234.21",
-                "value": "\u00a4####0.00"
+                "value": "¤####0.00"
               },
               {
                 "name": "1,234.210",
@@ -11941,12 +12005,30 @@
         "value": "",
         "description": "Leave on Default to use the app's size for the item variant.",
         "options": [
-          { "name": "Default", "value": "" },
-          { "name": "X-Small", "value": "labelSmall" },
-          { "name": "Small", "value": "labelMedium" },
-          { "name": "Medium", "value": "labelLarge" },
-          { "name": "Large", "value": "titleMedium" },
-          { "name": "X-Large", "value": "titleLarge" }
+          {
+            "name": "Default",
+            "value": ""
+          },
+          {
+            "name": "X-Small",
+            "value": "labelSmall"
+          },
+          {
+            "name": "Small",
+            "value": "labelMedium"
+          },
+          {
+            "name": "Medium",
+            "value": "labelLarge"
+          },
+          {
+            "name": "Large",
+            "value": "titleMedium"
+          },
+          {
+            "name": "X-Large",
+            "value": "titleLarge"
+          }
         ]
       },
       {
@@ -11956,10 +12038,22 @@
         "valueType": "string",
         "value": "regular",
         "options": [
-          { "name": "Light", "value": "light" },
-          { "name": "Regular", "value": "regular" },
-          { "name": "Bold", "value": "bold" },
-          { "name": "Black", "value": "black" }
+          {
+            "name": "Light",
+            "value": "light"
+          },
+          {
+            "name": "Regular",
+            "value": "regular"
+          },
+          {
+            "name": "Bold",
+            "value": "bold"
+          },
+          {
+            "name": "Black",
+            "value": "black"
+          }
         ]
       },
       {
@@ -11978,16 +12072,36 @@
         "value": "",
         "description": "Leave on Default to use the app's size for the item variant.",
         "options": [
-          { "name": "Default", "value": "" },
-          { "name": "X-Small", "value": "labelSmall" },
-          { "name": "Small", "value": "labelMedium" },
-          { "name": "Medium", "value": "labelLarge" },
-          { "name": "Large", "value": "titleMedium" },
-          { "name": "X-Large", "value": "titleLarge" }
+          {
+            "name": "Default",
+            "value": ""
+          },
+          {
+            "name": "X-Small",
+            "value": "labelSmall"
+          },
+          {
+            "name": "Small",
+            "value": "labelMedium"
+          },
+          {
+            "name": "Medium",
+            "value": "labelLarge"
+          },
+          {
+            "name": "Large",
+            "value": "titleMedium"
+          },
+          {
+            "name": "X-Large",
+            "value": "titleLarge"
+          }
         ],
         "condition": {
           "!=": [
-            { "var": "mobilehidesubtitle" },
+            {
+              "var": "mobilehidesubtitle"
+            },
             true
           ]
         }
@@ -11999,14 +12113,28 @@
         "valueType": "string",
         "value": "light",
         "options": [
-          { "name": "Light", "value": "light" },
-          { "name": "Regular", "value": "regular" },
-          { "name": "Bold", "value": "bold" },
-          { "name": "Black", "value": "black" }
+          {
+            "name": "Light",
+            "value": "light"
+          },
+          {
+            "name": "Regular",
+            "value": "regular"
+          },
+          {
+            "name": "Bold",
+            "value": "bold"
+          },
+          {
+            "name": "Black",
+            "value": "black"
+          }
         ],
         "condition": {
           "!=": [
-            { "var": "mobilehidesubtitle" },
+            {
+              "var": "mobilehidesubtitle"
+            },
             true
           ]
         }
@@ -12031,146 +12159,200 @@
         "name": "basic"
       },
       {
-        "component": "aem-content",
-        "name": "folder",
-        "label": "Product Folder",
+        "component": "container",
+        "label": "Product source",
+        "name": "pdProductSourceProperties",
         "valueType": "string",
-        "required": true,
-        "rootPath": "/content/dam"
+        "collapsible": true,
+        "fields": [
+          {
+            "component": "aem-content",
+            "name": "folder",
+            "label": "Product Folder",
+            "valueType": "string",
+            "required": true,
+            "rootPath": "/content/dam"
+          },
+          {
+            "component": "aem-content",
+            "name": "pd-recommended-path",
+            "label": "Recommended Product Detail Page Path",
+            "valueType": "string"
+          }
+        ]
       },
       {
-        "component": "text",
-        "name": "productvieweventtype",
-        "label": "Product View Event Type",
-        "value": "",
+        "component": "container",
+        "label": "AEP events",
+        "name": "pdEventProperties",
         "valueType": "string",
-        "description": "Optional Launch event fired when the product page loads."
+        "collapsible": true,
+        "fields": [
+          {
+            "component": "text",
+            "name": "productvieweventtype",
+            "label": "Product View Event Type",
+            "value": "",
+            "valueType": "string",
+            "description": "Optional Launch event fired when the product page loads."
+          },
+          {
+            "component": "text",
+            "name": "addtocarteventtype",
+            "label": "Add To Cart Event Type",
+            "value": "",
+            "valueType": "string",
+            "description": "Optional Launch event fired on Add to Cart click."
+          },
+          {
+            "component": "text",
+            "name": "addtowishlisteventtype",
+            "label": "Add To Wishlist Event Type",
+            "value": "",
+            "valueType": "string",
+            "description": "Optional Launch event fired on Add to Wishlist click.",
+            "condition": {
+              "==": [
+                {
+                  "var": "showaddtowishlistbutton"
+                },
+                true
+              ]
+            }
+          }
+        ]
       },
       {
-        "component": "text",
-        "name": "addtocarteventtype",
-        "label": "Add To Cart Event Type",
-        "value": "",
+        "component": "container",
+        "label": "Buttons and Extras",
+        "name": "pdButtonProperties",
         "valueType": "string",
-        "description": "Optional Launch event fired on Add to Cart click."
+        "collapsible": true,
+        "fields": [
+          {
+            "component": "boolean",
+            "name": "showaddtocartbutton",
+            "label": "Show Add To Cart Button",
+            "value": "true",
+            "valueType": "boolean",
+            "description": "When disabled, the Add to Cart button is not rendered."
+          },
+          {
+            "component": "boolean",
+            "name": "showaddtowishlistbutton",
+            "label": "Show Add To Wishlist Button",
+            "value": "true",
+            "valueType": "boolean",
+            "description": "When disabled, Add to Cart and Add to Wishlist buttons are not rendered."
+          },
+          {
+            "component": "boolean",
+            "name": "showquantity",
+            "label": "Show Quantity Dropdown",
+            "value": "false",
+            "valueType": "boolean",
+            "description": "When enabled, a quantity dropdown will be shown."
+          },
+          {
+            "component": "number",
+            "name": "maxquantity",
+            "label": "Quantity Options",
+            "valueType": "number",
+            "value": 1,
+            "description": "The number of quantity options to be shown from when adding to cart. The dropdown will be populated with values starting from 1 and ends on the number that is authored."
+          },
+          {
+            "component": "boolean",
+            "name": "showextras",
+            "label": "Show Extras",
+            "value": "false",
+            "valueType": "boolean",
+            "description": "When enabled, an extras section with checkboxes will be shown based on the options authored below."
+          },
+          {
+            "component": "text",
+            "name": "extraoptions",
+            "label": "Extra Options",
+            "multi": true,
+            "valueType": "string[]",
+            "description": "If the extra options are enabled, the authored values will be shown as the extras in the UI."
+          }
+        ]
       },
       {
-        "component": "boolean",
-        "name": "showaddtowishlistbutton",
-        "label": "Show Add To Wishlist Button",
-        "value": "true",
-        "valueType": "boolean",
-        "description": "When disabled, Add to Cart and Add to Wishlist buttons are not rendered."
-      },
-      {
-        "component": "boolean",
-        "name": "showaddtocartbutton",
-        "label": "Show Add To Cart Button",
-        "value": "true",
-        "valueType": "boolean",
-        "description": "When disabled, the Add to Cart button is not rendered."
-      },
-      {
-        "component": "text",
-        "name": "addtowishlisteventtype",
-        "label": "Add To Wishlist Event Type",
-        "value": "",
+        "component": "container",
+        "label": "Related products",
+        "name": "pdRelatedProductsProperties",
         "valueType": "string",
-        "description": "Optional Launch event fired on Add to Wishlist click.",
-        "condition": {
-          "==": [
-            {
-              "var": "showaddtowishlistbutton"
-            },
-            true
-          ]
-        }
+        "collapsible": true,
+        "fields": [
+          {
+            "component": "boolean",
+            "name": "showyoumayalsolikesection",
+            "label": "Show Related Products Section",
+            "value": "true",
+            "valueType": "boolean",
+            "description": "When disabled, the Related Products section is not rendered."
+          },
+          {
+            "component": "text",
+            "name": "relatedproductstitle",
+            "label": "Heading for Related Products section",
+            "value": "YOU MAY ALSO LIKE",
+            "valueType": "string",
+            "description": "Authored heading will be displayed as a title of the Related Product Section."
+          }
+        ]
       },
       {
-        "component": "boolean",
-        "name": "showyoumayalsolikesection",
-        "label": "Show Related Products Section",
-        "value": "true",
-        "valueType": "boolean",
-        "description": "When disabled, the Related Products section is not rendered."
-      },
-      {
-        "component": "text",
-        "name": "relatedproductstitle",
-        "label": "Heading for Related Products section",
-        "value": "YOU MAY ALSO LIKE",
+        "component": "container",
+        "label": "Recipe variation (Halliby)",
+        "name": "pdRecipeProperties",
         "valueType": "string",
-        "description": "Authored heading will be displayed as a title of the Related Product Section."
+        "collapsible": true,
+        "fields": [
+          {
+            "component": "boolean",
+            "name": "alt-variation",
+            "label": "Recipe Detail variation for Halliby",
+            "value": "false",
+            "valueType": "boolean",
+            "description": "Features a full-width, 50/50 split header hero (image left, bold title right). Below is a 70/30 layout: a wide left column for rich-text ingredients/instructions, and a narrow right sidebar housing the chef's profile card and a vertical stack of compact recipe recommendation cards. Collapses to a single column on mobile. (Note: Styling will be required for other websites as the base styling is halliby only.)"
+          },
+          {
+            "component": "text",
+            "name": "ingredientstitle",
+            "label": "Recipe Details Title",
+            "value": "Ingredients",
+            "valueType": "string",
+            "description": "Heading of the recipe details content section below the hero image."
+          },
+          {
+            "component": "boolean",
+            "name": "showrecipeauthor",
+            "label": "Show Recipe Author",
+            "value": "false",
+            "valueType": "boolean",
+            "description": "If enabled, a hardcoded recipe author block in the sidebar will be shown."
+          }
+        ]
       },
       {
-        "component": "boolean",
-        "name": "alt-variation",
-        "label": "Recipe Detail variation for Halliby",
-        "value": "false",
-        "valueType": "boolean",
-        "description": "Features a full-width, 50/50 split header hero (image left, bold title right). Below is a 70/30 layout: a wide left column for rich-text ingredients/instructions, and a narrow right sidebar housing the chef's profile card and a vertical stack of compact recipe recommendation cards. Collapses to a single column on mobile. (Note: Styling will be required for other websites as the base styling is halliby only.)"
-      },
-      {
-        "component": "text",
-        "name": "ingredientstitle",
-        "label": "Recipe Details Title",
-        "value": "Ingredients",
+        "component": "container",
+        "label": "Styling",
+        "name": "pdStylingProperties",
         "valueType": "string",
-        "description": "Heading of the recipe details content section below the hero image."
-      },
-      {
-        "component": "boolean",
-        "name": "showrecipeauthor",
-        "label": "Show Recipe Author",
-        "value": "false",
-        "valueType": "boolean",
-        "description": "If enabled, a hardcoded recipe author block in the sidebar will be shown."
-      },
-      {
-        "component": "aem-content",
-        "name": "pd-recommended-path",
-        "label": "Recommended Product Detail Page Path",
-        "valueType": "string"
-      },
-      {
-        "component": "text",
-        "name": "custom-class",
-        "label": "Custom class",
-        "value": "",
-        "valueType": "string",
-        "description": "Space-separated class names to add to the block"
-      },
-      {
-        "component": "boolean",
-        "name": "showextras",
-        "label": "Show Extras",
-        "value": "false",
-        "valueType": "boolean",
-        "description": "When enabled, an extras section with checkboxes will be shown based on the options authored below."
-      },
-      {
-        "component": "text",
-        "name": "extraoptions",
-        "label": "Extra Options",
-        "multi": true,
-        "valueType": "string[]",
-        "description": "If the extra options are enabled, the authored values will be shown as the extras in the UI."
-      },
-      {
-        "component": "boolean",
-        "name": "showquantity",
-        "label": "Show Quantity Dropdown",
-        "value": "false",
-        "valueType": "boolean",
-        "description": "When enabled, a quantity dropdown will be shown."
-      },
-      {
-        "component": "number",
-        "name": "maxquantity",
-        "label": "Quantity Options",
-        "valueType": "number",
-        "value": 1,
-        "description": "The number of quantity options to be shown from when adding to cart. The dropdown will be populated with values starting from 1 and ends on the number that is authored."
+        "collapsible": true,
+        "fields": [
+          {
+            "component": "text",
+            "name": "custom-class",
+            "label": "Custom class",
+            "value": "",
+            "valueType": "string",
+            "description": "Space-separated class names to add to the block"
+          }
+        ]
       },
       {
         "component": "tab",
