@@ -22,125 +22,60 @@
       "id": "product-detail",
       "fields": [
         {
-          "component": "container",
-          "label": "Product source",
-          "name": "pdProductSourceProperties",
+          "component": "aem-content",
+          "name": "folder",
+          "label": "Product Folder",
           "valueType": "string",
-          "collapsible": true,
-          "fields": [
-            {
-              "component": "aem-content",
-              "name": "folder",
-              "label": "Product Folder",
-              "valueType": "string",
-              "required": true,
-              "rootPath": "/content/dam"
-            },
-            {
-              "component": "aem-content",
-              "name": "pd-recommended-path",
-              "label": "Recommended Product Detail Page Path",
-              "valueType": "string"
-            }
-          ]
+          "required": true,
+          "rootPath": "/content/dam"
         },
         {
-          "component": "container",
-          "label": "AEP events",
-          "name": "pdEventProperties",
+          "component": "text",
+          "name": "productvieweventtype",
+          "label": "Product View Event Type",
+          "value": "",
           "valueType": "string",
-          "collapsible": true,
-          "fields": [
-            {
-              "component": "text",
-              "name": "productvieweventtype",
-              "label": "Product View Event Type",
-              "value": "",
-              "valueType": "string",
-              "description": "Optional Launch event fired when the product page loads."
-            },
-            {
-              "component": "text",
-              "name": "addtocarteventtype",
-              "label": "Add To Cart Event Type",
-              "value": "",
-              "valueType": "string",
-              "description": "Optional Launch event fired on Add to Cart click."
-            },
-            {
-              "component": "text",
-              "name": "addtowishlisteventtype",
-              "label": "Add To Wishlist Event Type",
-              "value": "",
-              "valueType": "string",
-              "description": "Optional Launch event fired on Add to Wishlist click.",
-              "condition": {
-                "==": [
-                  {
-                    "var": "showaddtowishlistbutton"
-                  },
-                  true
-                ]
-              }
-            }
-          ]
+          "description": "Optional Launch event fired when the product page loads."
         },
         {
-          "component": "container",
-          "label": "Buttons and Extras",
-          "name": "pdButtonProperties",
+          "component": "text",
+          "name": "addtocarteventtype",
+          "label": "Add To Cart Event Type",
+          "value": "",
           "valueType": "string",
-          "collapsible": true,
-          "fields": [
-            {
-              "component": "boolean",
-              "name": "showaddtocartbutton",
-              "label": "Show Add To Cart Button",
-              "value": "true",
-              "valueType": "boolean",
-              "description": "When disabled, the Add to Cart button is not rendered."
-            },
-            {
-              "component": "boolean",
-              "name": "showaddtowishlistbutton",
-              "label": "Show Add To Wishlist Button",
-              "value": "true",
-              "valueType": "boolean",
-              "description": "When disabled, Add to Cart and Add to Wishlist buttons are not rendered."
-            },
-            {
-              "component": "boolean",
-              "name": "showquantity",
-              "label": "Show Quantity Dropdown",
-              "value": "false",
-              "valueType": "boolean",
-              "description": "When enabled, a quantity dropdown will be shown."
-            },
-            {
-              "component": "number",
-              "name": "maxquantity",
-              "label": "Quantity Options",
-              "valueType": "number",
-              "value": 1,
-              "description": "The number of quantity options to be shown from when adding to cart. The dropdown will be populated with values starting from 1 and ends on the number that is authored."
-            },
-            {
-              "component": "boolean",
-              "name": "showextras",
-              "label": "Show Extras",
-              "value": "false",
-              "valueType": "boolean",
-              "description": "When enabled, an extras section with checkboxes will be shown based on the options authored below."
-            },
-            {
-              "component": "text",
-              "name": "extraoptions",
-              "label": "Extra Options",
-              "multi": true,
-              "valueType": "string[]",
-              "description": "If the extra options are enabled, the authored values will be shown as the extras in the UI."
-            }
-          ]
+          "description": "Optional Launch event fired on Add to Cart click."
+        },
+        {
+          "component": "boolean",
+          "name": "showaddtowishlistbutton",
+          "label": "Show Add To Wishlist Button",
+          "value": "true",
+          "valueType": "boolean",
+          "description": "When disabled, Add to Cart and Add to Wishlist buttons are not rendered."
+        },
+        {
+          "component": "boolean",
+          "name": "showaddtocartbutton",
+          "label": "Show Add To Cart Button",
+          "value": "true",
+          "valueType": "boolean",
+          "description": "When disabled, the Add to Cart button is not rendered."
+        },
+        {
+          "component": "text",
+          "name": "addtowishlisteventtype",
+          "label": "Add To Wishlist Event Type",
+          "value": "",
+          "valueType": "string",
+          "description": "Optional Launch event fired on Add to Wishlist click.",
+          "condition": {
+            "==": [
+              {
+                "var": "showaddtowishlistbutton"
+              },
+              true
+            ]
+          }
         },
         {
           "component": "container",
@@ -201,21 +136,50 @@
           ]
         },
         {
-          "component": "container",
-          "label": "Styling",
-          "name": "pdStylingProperties",
+          "component": "aem-content",
+          "name": "pd-recommended-path",
+          "label": "Recommended Product Detail Page Path",
+          "valueType": "string"
+        },
+        {
+          "component": "text",
+          "name": "custom-class",
+          "label": "Custom class",
+          "value": "",
           "valueType": "string",
-          "collapsible": true,
-          "fields": [
-            {
-              "component": "text",
-              "name": "custom-class",
-              "label": "Custom class",
-              "value": "",
-              "valueType": "string",
-              "description": "Space-separated class names to add to the block"
-            }
-          ]
+          "description": "Space-separated class names to add to the block"
+        },
+        {
+          "component": "boolean",
+          "name": "showextras",
+          "label": "Show Extras",
+          "value": "false",
+          "valueType": "boolean",
+          "description": "When enabled, an extras section with checkboxes will be shown based on the options authored below."
+        },
+        {
+          "component": "text",
+          "name": "extraoptions",
+          "label": "Extra Options",
+          "multi": true,
+          "valueType": "string[]",
+          "description": "If the extra options are enabled, the authored values will be shown as the extras in the UI."
+        },
+        {
+          "component": "boolean",
+          "name": "showquantity",
+          "label": "Show Quantity Dropdown",
+          "value": "false",
+          "valueType": "boolean",
+          "description": "When enabled, a quantity dropdown will be shown."
+        },
+        {
+          "component": "number",
+          "name": "maxquantity",
+          "label": "Quantity Options",
+          "valueType": "number",
+          "value": 1,
+          "description": "The number of quantity options to be shown from when adding to cart. The dropdown will be populated with values starting from 1 and ends on the number that is authored."
         },
         {
           "component": "tab",
