@@ -1,0 +1,1072 @@
+body.zuvia-theme {
+  --main-accent-color: #574DC6;
+  --link-hover-color: #574DC6;
+  --nav-text-color: #000000;
+  --footer-text-color: #000000;
+  --light-color: #F5F5F5;
+  --zuvia-sky: #A8CAE7;
+  --zuvia-butter: #FBFAA6;
+  --spacing-xhuge: 9rem;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+body.zuvia-theme main {
+  flex: 1;
+}
+
+body.zuvia-theme main > .section > div {
+  padding: 0;
+}
+
+@media screen and (max-width: 900px) {
+  body.zuvia-theme main > .section > div {
+    padding: 0 16px;
+  }
+}
+
+body.zuvia-theme header .nav-wrapper {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+body.zuvia-theme footer {
+  background-color: var(--light-color);
+  color: #000000;
+}
+
+body.zuvia-theme header nav {
+  max-width: 1200px;
+}
+
+body.zuvia-theme header .nav-brand,
+body.zuvia-theme header nav .nav-brand a,
+body.zuvia-theme header nav .nav-brand picture {
+  display: flex;
+  align-items: center;
+}
+
+body.zuvia-theme header nav .nav-sections ul > li > a,
+body.zuvia-theme footer .footer,
+body.zuvia-theme footer .footer p,
+body.zuvia-theme footer .footer a {
+  color: #000000;
+}
+
+body.zuvia-theme header nav .nav-sections ul > li > a {
+  font-family: 'Adobe Clean Bold';
+  font-size: 1.1rem;
+  display: block;
+}
+
+body.zuvia-theme footer .footer > div {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+body.zuvia-theme .TopRibbon__content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+body.zuvia-theme header nav .nav-sections ul > li > a::before {
+  background: var(--main-accent-color);
+}
+
+body.zuvia-theme footer .footer a::after {
+  content: none !important;
+  display: none !important;
+}
+
+body.zuvia-theme footer .footer p:has(> a) {
+  font-size: .75rem;
+  justify-content: flex-end;
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+body.zuvia-theme header nav .nav-sections ul > li > a:hover,
+body.zuvia-theme footer .footer a:hover {
+  color: var(--main-accent-color);
+}
+
+body.zuvia-theme .lang-switcher .lang-button,
+body.zuvia-theme a.sign-in-btn,
+body.zuvia-theme header nav .nav-tools a[href*="sign"] {
+  color: #000000;
+  border: 1px solid rgb(0 0 0 / 40%);
+}
+
+body.zuvia-theme header nav .nav-tools {
+  gap: 16px;
+}
+
+body.zuvia-theme header nav .nav-tools .cart-icon,
+body.zuvia-theme header nav .nav-tools a[href*="cart"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  position: relative;
+  text-decoration: none;
+  cursor: pointer;
+  background-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg" fill="%23000"><ellipse fill-rule="evenodd" cx="10.445" cy="31.143" rx="2.667" ry="2.917"/><ellipse fill-rule="evenodd" cx="25.778" cy="31.143" rx="2.667" ry="2.917"/><path fill-rule="evenodd" d="M29.326,24H10.469l.762-2.6H28a1.331,1.331,0,0,0,1.307-1.071L33.974,7.66a1.334,1.334,0,0,0-1.308-1.595H32.54v-.03H6.5l-1.289-3.5A1.335,1.335,0,0,0,3.889,1.4H1.333a1.334,1.334,0,0,0,0,2.667H2.739L8.667,20,7.373,25.075A1.569,1.569,0,0,0,8.667,27H29.333a1.589,1.589,0,0,0,1.334-1.6A1.4,1.4,0,0,0,29.326,24ZM7.529,8.835H30.6l-3.693,9.9H11.174Z" transform="translate(0)"/></svg>');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 20px 20px;
+  background-color: transparent;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+  overflow: visible;
+}
+
+body.zuvia-theme header nav .nav-tools .cart-icon::after,
+body.zuvia-theme header nav .nav-tools a[href*="cart"]::after {
+  content: none !important;
+}
+
+body.zuvia-theme header nav .nav-tools .cart-icon:hover,
+body.zuvia-theme header nav .nav-tools a[href*="cart"]:hover {
+  background-color: #e8e8e8;
+}
+
+body.zuvia-theme header nav .nav-tools .cart-icon .cart-badge {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  min-width: 18px;
+  height: 18px;
+  background-color: #ff0000;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 4px;
+  line-height: 1;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 30%);
+  z-index: 1;
+}
+body.zuvia-theme .hero.block.overlay.hero--text-overlay-off picture, body.zuvia-theme .hero.image-background-text-left.hero--text-overlay-off picture, body.zuvia-theme .hero.image-background-text-right.hero--text-overlay-off picture {
+    filter: brightness(1);
+}
+body.zuvia-theme header nav .nav-tools .cart-icon .cart-badge[style*='display: none'] {
+  display: none !important;
+}
+body.zuvia-theme .hero.image-background-text-right div:nth-child(2) {
+    margin-right: 0;
+}
+body.zuvia-theme .cta-button a.button::after,
+body.zuvia-theme .cta-button-secondary a.button::after,
+body.zuvia-theme .cta-button-dark a.button::after,
+body.zuvia-theme .button-container.cta-link a::after {
+  content: none !important;
+  display: none !important;
+}
+
+body.zuvia-theme a.sign-in-btn,
+body.zuvia-theme header nav .nav-tools a[href*="sign"] {
+  text-align: center;
+  align-items: center;
+  padding: 10px 25px;
+}
+
+body.zuvia-theme .search.search-icon .search-box .icon img,
+body.zuvia-theme .search.search-icon .search-trigger .icon img {
+  filter: invert(0);
+}
+body.zuvia-theme .iframe-wrapper {
+  height: calc(100vh - 300px);
+  overflow: hidden;
+}
+
+body.zuvia-theme .iframe.block {
+  overflow: hidden;
+}
+
+body.zuvia-theme .iframe.block iframe {
+  margin: 0 var(--section-gutter-space);
+}
+
+@media (width < 900px) {
+  body.zuvia-theme header nav .nav-sections ul > li > a {
+    color: #000000;
+  }
+
+  body.zuvia-theme footer .footer {
+    padding: 0 16px;
+  }
+
+  body.zuvia-theme footer .footer div:has(> p > a) {
+    display: none;
+  }
+
+  body.zuvia-theme footer .footer div .default-content-wrapper > p {
+    flex: unset !important;
+    max-width: 100% !important;
+  }
+
+  body.zuvia-theme a.sign-in-btn, body.zuvia-theme header nav .nav-tools a[href*="sign"] {
+    border: 0;
+    padding: 0;
+    width: 18px;
+    height: 18px;
+  }
+}
+body.zuvia-theme .hero.block{
+  min-height: 500px;
+  height: 500px;
+}
+
+/*membership*/
+body.zuvia-theme main .membership .membership-title {
+  margin: 0 auto 30px;
+}
+
+body.zuvia-theme main .membership form {
+  padding: 40px;
+}
+
+body.zuvia-theme main .membership.form form .membership-panel.panel-wrapper {
+  gap: 30px 30px;
+}
+
+body.zuvia-theme main .membership label {
+  margin-bottom: 8px;
+}
+
+body.zuvia-theme main .membership .submit-wrapper {
+  margin-top: 10px;
+}
+
+@media (width <= 768px) {
+  body.zuvia-theme main .membership .membership-title {
+    margin-bottom: 24px;
+  }
+
+  body.zuvia-theme main .membership form {
+    padding: 30px 20px;
+  }
+
+  body.zuvia-theme main .membership.form form .membership-panel.panel-wrapper {
+    gap: 20px 20px;
+  }
+}
+
+@media (width <= 480px) {
+  body.zuvia-theme main .membership form {
+    padding: 24px 16px;
+  }
+}
+
+.section.banner-less-height.hero-container .hero {
+    min-height: 300px;
+    height: 300px !important;
+}
+
+body.zuvia-theme .section.ContentCardContainer,
+body.zuvia-theme .section.ContentCardContainer > div,
+body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner {
+  min-height: 300px;
+  height: 300px !important;
+  overflow: hidden;
+}
+
+body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner {
+  position: relative;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: left;
+  
+  box-sizing: border-box;
+}
+
+body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner .Image,
+body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner .Image img {
+  width: 100%;
+  height: 300px !important;
+}
+
+body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner .Image img {
+  display: block;
+  object-fit: cover;
+  filter: brightness(.65);
+}
+
+body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner .Banner__content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: left;
+  max-width: 600px;
+  margin-left: 5%;
+  padding: 20px;
+  box-sizing: border-box;
+  background: transparent;
+}
+
+body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner .Title,
+body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner .Title__content {
+  width: 100%;
+  text-align: left;
+}
+
+body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner .Title__pretitle,
+body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner .Title h2 {
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin: 0 0 20px;
+  text-align: left;
+  color: var(--text-light, #fff);
+}
+
+body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner .Title__pretitle {
+  font-family: 'Adobe Clean Bold';
+  font-size: 1rem;
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner .Title h2 {
+  font-family: var(--black-font-family);
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner .Button {
+  margin-top: 30px;
+  text-align: left;
+}
+
+body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner .Button button {
+  display: none;
+  min-height: 0;
+  padding: 0.875rem 1.5rem;
+  border: 2px solid var(--main-accent-color);
+  background: var(--main-accent-color);
+  color: var(--text-light, #fff);
+  font-family: 'Adobe Clean Bold';
+  font-size: 1rem;
+  line-height: 1;
+  box-shadow: none;
+  cursor: pointer;
+}
+
+body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner .Button button:hover {
+  background-color: rgb(255 255 255 / 10%);
+  border-color: var(--text-light, #fff);
+}
+
+@media (width <= 768px) {
+  body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner {
+    padding: 30px 20px;
+  }
+
+  body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner .Banner__content {
+    max-width: calc(100% - 40px);
+    margin-left: 0;
+    padding: 16px 20px;
+  }
+
+  body.zuvia-theme .section.ContentCardContainer .Banner.hero-banner .Title h2 {
+    font-size: 24px;
+  }
+}
+body.zuvia-theme .hero.image-background-text-left div:nth-child(2) {
+    margin-left: 0;
+}
+
+/*slider*/
+body.zuvia-theme .section > div.carousel-wrapper {
+  overflow: visible;
+  margin: 0 auto;
+  max-width: none;
+}
+
+body.zuvia-theme .carousel .button-container .next {
+  right: -25px;
+}
+
+body.zuvia-theme .carousel .button-container .prev {
+  left: -25px;
+}
+
+@media only screen and (width > 1024px) {
+  body.zuvia-theme .carousel-container > .default-content-wrapper {
+    flex: 0.824;
+  }
+}
+
+body.zuvia-theme .hero p {
+  font-family: 'Adobe Clean Black';
+}
+
+body.zuvia-theme .default-content-wrapper .button-container {
+  text-align: center;
+  margin: 0;
+}
+
+body.zuvia-theme .default-content-wrapper .button-container a.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding: 0.875rem 1.5rem;
+  border: 2px solid #d7d7d7;
+  background: #fff;
+  color: #2f3138;
+  font-family: 'Adobe Clean Bold';
+  font-size: 1rem;
+  line-height: 1;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow: none;
+}
+
+body.zuvia-theme .default-content-wrapper .button-container a.button::after {
+  content: none !important;
+  display: none !important;
+}
+
+body.zuvia-theme .default-content-wrapper .button-container a.button:hover {
+  border-color: #bdbdbd;
+  background: #fff;
+  color: #2f3138;
+}
+
+body.zuvia-theme main .section.join-us-container .join-us-wrapper {
+  display: flex !important;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+body.zuvia-theme main .section.join-us-container .join-us.block {
+  flex: 0 0 70% !important;
+  width: 70% !important;
+  max-width: 70% !important;
+  margin-left: auto;
+  background: transparent;
+  min-width: 0;
+}
+
+body.zuvia-theme main .join-us {
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+body.zuvia-theme main .join-us .form,
+body.zuvia-theme main .join-us form,
+body.zuvia-theme main .join-us .panel-wrapper {
+  background: transparent !important;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+
+body.zuvia-theme main .join-us .panel-wrapper {
+  display: grid !important;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 2rem;
+  padding: 0 !important;
+  border: none !important;
+  margin: 0 !important;
+}
+
+body.zuvia-theme main .join-us .heading-wrapper {
+  grid-column: 1 / -1;
+  margin: 0 0 1rem !important;
+  text-align: center;
+}
+
+body.zuvia-theme main .join-us .heading-wrapper > .field-label {
+  display: none !important;
+}
+
+body.zuvia-theme main .join-us .field-wrapper {
+  grid-column: span 6;
+  margin: 0;
+}
+
+body.zuvia-theme main .join-us .submit-wrapper {
+  grid-column: 1 / -1;
+  margin-top: 0;
+  text-align: left;
+}
+
+body.zuvia-theme main .join-us input[type="text"],
+body.zuvia-theme main .join-us input[type="email"],
+body.zuvia-theme main .join-us input[type="tel"] {
+  width: 100%;
+  height: 38px;
+  padding: 0 1rem;
+  margin: 0;
+  border: 2px solid #d8d8d8;
+  border-radius: 0;
+  background: #fff;
+  color: #2f3138;
+  box-shadow: none;
+}
+
+body.zuvia-theme main .join-us input[type="text"]:focus,
+body.zuvia-theme main .join-us input[type="email"]:focus,
+body.zuvia-theme main .join-us input[type="tel"]:focus {
+  border-color: #bdbdbd;
+  box-shadow: none;
+}
+
+body.zuvia-theme main .join-us .submit-wrapper button {
+  width: auto;
+  min-width: 120px;
+  padding: 0.9rem 2rem;
+  border: 0;
+  border-radius: 0;
+  background: var(--main-accent-color);
+  color: #fff;
+  font-family: 'Adobe Clean Bold';
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  box-shadow: none;
+}
+
+body.zuvia-theme main .join-us .submit-wrapper button:hover {
+  background: var(--main-accent-color);
+  color: #fff;
+  border: 0;
+  box-shadow: none;
+  transform: none;
+}
+
+
+/* Feature Support Cards - Zuvia Style */
+.cards.feature-support {
+    padding: 0;
+    margin: 0;
+    margin-top: 20px;
+}
+.cards.feature-support li.image-left.cards-card--alignment-left {
+    height: 75px;
+}
+.feature-support .cards > ul > li.teaser-overlay .cards-card-body p {
+    font-family: 'Adobe Clean Black';
+    margin: 10px 0;
+    font-size: 16px;
+    line-height: 24px;
+    font-size: 1.1rem;
+    font-weight: 800;
+    width: 50%;
+}
+.zuvia-theme .cards > ul > li.teaser-overlay .cards-card-body p {
+    font-family: 'Adobe Clean Black';
+    margin: 10px 0;
+    font-size: 16px;
+    line-height: 24px;
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+.cards.feature-support > ul {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.cards.feature-support > ul > li.image-left {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background: transparent;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0;
+    margin: 0;
+    width: 384px;
+}
+
+.cards.feature-support > ul > li.image-left .cards-card-image {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    margin: 0;
+    flex-grow: unset !important;
+    flex-basis: unset !important;
+}
+
+.cards.feature-support > ul > li.image-left .cards-card-image img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.cards.feature-support > ul > li.image-left .cards-card-body {
+    flex: unset !important;
+    flex-grow: unset !important;
+    flex-basis: unset !important;
+    padding: 0;
+    margin: 0 !important;
+}
+
+.cards-config {
+    display: none;
+}
+
+.cards.feature-support > ul > li.image-left .cards-card-body h1,
+.cards.feature-support > ul > li.image-left .cards-card-body h2,
+.cards.feature-support > ul > li.image-left .cards-card-body h3,
+.cards.feature-support > ul > li.image-left .cards-card-body h4 {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 1.3;
+    color: #333333;
+}
+
+.cards.feature-support > ul > li.image-left .cards-card-body p {
+    margin: 0 !important;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #666666;
+    font-weight: 400;
+}
+
+/* Responsive for Feature Support Cards */
+@media (max-width: 900px) {
+    .cards.feature-support {
+        padding: 20px;
+    }
+
+    .cards.feature-support > ul {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .cards.feature-support > ul > li.image-left {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+}
+
+body.zuvia-theme h1 {
+  font-size: 28px;
+}
+
+body.zuvia-theme .hero h2 {
+  font-size: 28px;
+}
+body.zuvia-theme .na-carousel-wrapper{
+    padding: 0;
+}
+
+@media (width <= 768px) {
+  body.zuvia-theme main .section.join-us-container .join-us.block {
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  body.zuvia-theme main .join-us .field-wrapper {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ─── Product Detail - Extras, Quantity & Recipe Overrides ──────────────── */
+
+/* Headings (Adobe Clean Bold, Black, Uppercase) */
+body.zuvia-theme main .product-detail .pd-extras-title,
+body.zuvia-theme main .product-detail .pd-quantity-title,
+body.zuvia-theme main .product-detail .recipe-hero__title,
+body.zuvia-theme main .product-detail .recipe-main__title,
+body.zuvia-theme main .product-detail .recipe-author__name {
+  font-family: 'Adobe Clean Bold', sans-serif;
+  color: #000000;
+  text-transform: uppercase;
+  font-size: 30px;
+}
+
+/* Body Text & Labels (Adobe Clean, Dark Gray) */
+body.zuvia-theme main .product-detail .recipe-main__content,
+body.zuvia-theme main .product-detail .recipe-main__content p,
+body.zuvia-theme main .product-detail .recipe-main__content li,
+body.zuvia-theme main .product-detail .recipe-author__role {
+  color: #2f3138;
+  font-family: 'Adobe Clean', sans-serif;
+}
+
+/* Checkbox Labels specifically bolded for Zuvia */
+body.zuvia-theme main .product-detail .pd-extra-label {
+  color: #2f3138;
+  font-family: 'Adobe Clean Bold', sans-serif;
+  font-size: 0.95rem;
+}
+
+/* Checkboxes */
+body.zuvia-theme main .product-detail .pd-extra-checkbox {
+  accent-color: var(--main-accent-color); /* accent colour */
+  border-radius: 0;
+}
+
+/* Quantity Dropdown (Square, Gray Border) */
+body.zuvia-theme main .product-detail .pd-quantity-select {
+  border: 2px solid #d8d8d8;
+  border-radius: 0;
+  color: #2f3138;
+  height: 42px;
+  padding: 0 32px 0 16px;
+  font-family: 'Adobe Clean Bold', sans-serif;
+  background-color: #ffffff;
+}
+
+body.zuvia-theme main .product-detail .pd-quantity-select:focus {
+  border-color: #bdbdbd;
+  outline: none;
+}
+
+/* Match the default text dropdown arrow to Zuvia's dark gray */
+body.zuvia-theme main .product-detail .pd-quantity-select-wrapper::after {
+  color: #2f3138;
+  font-size: 0.75rem;
+}
+/* ─── Recipe Sidebar Recommendations Overrides - Zuvia ────────────────── */
+
+body.zuvia-theme main .product-detail .recipe-sidebar .pd-rec-title,
+body.zuvia-theme main .product-detail .recipe-sidebar .pd-rec-card-title {
+  color: #000000;
+  font-family: 'Adobe Clean Bold', sans-serif;
+  text-align: left;
+}
+
+body.zuvia-theme main .product-detail .recipe-sidebar .pd-rec-card-title {
+  font-size: 16px !important;
+}
+
+body.zuvia-theme main .product-detail .recipe-sidebar .pd-rec-title {
+  text-transform: uppercase;
+  font-size: 30px;
+  padding: 0;
+}
+
+body.zuvia-theme main .product-detail .recipe-sidebar .pd-rec-card {
+  gap: 1rem;
+}
+
+body.zuvia-theme main .product-detail .recipe-sidebar .pd-rec-card-meta {
+  padding: 0;
+}
+
+body.zuvia-theme main .product-detail .recipe-sidebar .pd-rec-card-meta::after {
+  color: #2f3138;
+  border-color: #d8d8d8;
+  border-radius: 0; /* Zuvia square shape */
+  font-family: 'Adobe Clean Bold', sans-serif;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+body.zuvia-theme main .product-detail .recipe-sidebar .pd-rec-card:hover .pd-rec-card-meta::after {
+  background-color: var(--main-accent-color); /* accent colour */
+  border-color: var(--main-accent-color);
+  color: #ffffff;
+}
+
+body.zuvia-theme main .product-detail .pd-video-layout .pd-video-category-tag {
+  background-color: #2f3138;
+  border-radius: 0;
+}
+
+body.zuvia-theme main .product-detail .pd-video-layout .pd-video-age {
+  color: #2f3138;
+  border-color: #2f3138;
+  border-radius: 0;
+}
+
+body.zuvia-theme header nav[aria-expanded='true'] {
+  padding-bottom: 20px;
+}
+
+body.zuvia-theme a.sign-in-btn::after, body.zuvia-theme header nav .nav-tools a[href*="sign"]::after {
+  content: unset;
+}
+
+@media screen and (max-width: 768px) {
+  body.zuvia-theme header .nav-hamburger button {
+    color: var(--nav-text-color, #2C2C2C);
+    width: 36px;
+    height: 36px;
+    background-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg" fill="%232C2C2C"><rect fill-rule="evenodd" height="4" rx="1" ry="1" width="28" x="4" y="16"/><rect fill-rule="evenodd" height="4" rx="1" ry="1" width="28" x="4" y="6"/><rect fill-rule="evenodd" height="4" rx="1" ry="1" width="28" x="4" y="26"/></svg>');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 18px 18px;
+  }
+
+  body.zuvia-theme header .nav-hamburger-icon,
+  body.zuvia-theme header .nav-hamburger-icon::before,
+  body.zuvia-theme header .nav-hamburger-icon::after {
+    content: unset;
+    display: none;
+  }
+
+  /* sign-in link becomes an icon-only account/avatar glyph on mobile */
+  body.zuvia-theme header nav .nav-tools .sign-in-btn::after {
+    content: none !important;
+  }
+
+  body.zuvia-theme main .section.sign-in-container .sign-in.block {
+    margin: 30px 0;
+  }
+
+  body.zuvia-theme header nav .nav-tools .sign-in-btn {
+    display: inline-flex;
+    width: 22px;
+    height: 22px;
+    align-items: center;
+    justify-content: center;
+    font-size: 0;
+    border: 0;
+    padding: 0;
+  }
+
+  body.zuvia-theme header nav .nav-tools .sign-in-btn::before {
+    content: '';
+    display: block;
+    width: 22px;
+    height: 22px;
+    background-color: var(--nav-text-color, #000);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg viewBox='0 0 36 36' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' d='M32.949,34a.993.993,0,0,0,1-1.053c-.661-7.184-8.027-9.631-10.278-9.827C22.026,22.977,22,21.652,22,20c0,0,3.532-3.943,3.532-8.958C25.532,5.617,22.445,2,18,2s-7.532,3.617-7.532,9.042C10.468,16.057,14,20,14,20c0,1.652-.026,2.977-1.674,3.12-2.251.2-9.617,2.643-10.278,9.827a.993.993,0,0,0,1,1.053Z'/%3E%3C/svg%3E") no-repeat center / contain;
+    mask: url("data:image/svg+xml,%3Csvg viewBox='0 0 36 36' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' d='M32.949,34a.993.993,0,0,0,1-1.053c-.661-7.184-8.027-9.631-10.278-9.827C22.026,22.977,22,21.652,22,20c0,0,3.532-3.943,3.532-8.958C25.532,5.617,22.445,2,18,2s-7.532,3.617-7.532,9.042C10.468,16.057,14,20,14,20c0,1.652-.026,2.977-1.674,3.12-2.251.2-9.617,2.643-10.278,9.827a.993.993,0,0,0,1,1.053Z'/%3E%3C/svg%3E") no-repeat center / contain;
+  }
+}
+
+@media (width < 900px) {
+  body.zuvia-theme header .search.search-icon .icon {
+    display: block;
+  }
+
+  body.zuvia-theme header nav .nav-tools .sign-in-btn {
+    display: inline-flex !important;
+  }
+
+  body.zuvia-theme header nav[aria-expanded='true'] .nav-tools .sign-in-btn,
+  body.zuvia-theme header nav[aria-expanded='true'] .nav-tools a[href*="sign"] {
+    font-size: 0 !important;
+    min-height: unset !important;
+    padding: unset !important;
+    text-align: unset !important;
+  }
+
+  body.zuvia-theme header nav[aria-expanded='true'] {
+    padding: 0 16px !important;
+  }
+
+  body.zuvia-theme header nav {
+    justify-content: flex-start;
+    padding: 0 16px;
+  }
+
+  body.zuvia-theme header .nav-brand {
+    flex: 1 1 auto;
+    display: flex;
+    justify-content: center;
+  }
+
+  body.zuvia-theme header nav .nav-brand a {
+    display: inline-flex;
+  }
+
+  /* keep the logo's own aspect ratio instead of being width-clamped by the grown flex box */
+  body.zuvia-theme header nav .nav-brand img {
+    height: 28px;
+    max-width: none;
+  }
+
+  body.zuvia-theme header nav .nav-brand a:has(img)::after {
+    content: unset;
+  }
+
+  body.zuvia-theme header nav[aria-expanded='true']::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 111111;
+    background-color: var(--dark-color-opacity);
+  }
+
+  body.zuvia-theme header nav[aria-expanded='true'] .nav-sections {
+    background-color: #fff;
+    padding: 1rem;
+    top: 85px;
+  }
+
+  body.zuvia-theme header nav[aria-expanded='true'] .nav-tools {
+    position: static;
+    width: unset;
+    background-color: unset;
+    padding: 0;
+  }
+
+  body.zuvia-theme header nav[aria-expanded='true'] .nav-tools .lang-switcher {
+    display: none !important;
+  }
+
+  body.zuvia-theme header nav .nav-tools {
+    gap: 0.5rem !important;
+  }
+
+  body.zuvia-theme header nav .nav-tools .user-profile-btn {
+    display: flex;
+  }
+
+  body.zuvia-theme header nav .nav-tools .user-profile-btn .user-name {
+    display: none;
+  }
+
+  body.zuvia-theme header nav[aria-expanded='true'] .nav-tools .search, body.zuvia-theme header nav[aria-expanded='true'] .nav-tools .search-trigger, body.zuvia-theme header nav[aria-expanded='true'] .nav-tools .icon-search-light {
+    display: block !important;
+  }
+
+  body.zuvia-theme .na-carousel-btn {
+    padding-bottom: 5px;
+  }
+
+  body.zuvia-theme main .create-account .submit-wrapper button {
+    text-align: center;
+  }
+
+  body.zuvia-theme main .section.section-horizontal-widths,
+  body.zuvia-theme main .section.sign-in-container {
+    flex-direction: column !important;
+  }
+
+  body.zuvia-theme main .section.section-horizontal-widths > div,
+  body.zuvia-theme main .section.sign-in-container .default-content-wrapper,
+  body.zuvia-theme main .section.sign-in-container .sign-in-wrapper {
+    max-width: unset !important;
+  }
+
+  body.zuvia-theme main .hero.image-right > div:nth-child(2) {
+    padding-left: 40px;
+  }
+
+  body.zuvia-theme .hero.block {
+    height: auto;
+  }
+
+  body.zuvia-theme main .join-us .panel-wrapper {
+    gap: 2rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body.zuvia-theme main .join-us .panel-wrapper .field-wrapper {
+    grid-column: span 1;
+  }
+
+  body.zuvia-theme .checkout-shipping-actions-panel button {
+    text-align: center;
+  }
+  
+  body.zuvia-theme .cards.feature-support > ul > li.image-left .cards-card-body {
+    align-items: center;
+  }
+
+  body.zuvia-theme .cards.feature-support li.image-left.cards-card--alignment-left {
+    height: unset;
+  }
+
+  body.zuvia-theme .cards.feature-support > ul > li.image-left picture,
+  body.zuvia-theme .cards.feature-support > ul > li.image-left .cards-card-image {
+    min-height: unset;
+  }
+}
+
+body.zuvia-theme .TopRibbon { display: flex; justify-content: center; background-color: #fafafa; }
+body.zuvia-theme .TopRibbon .TopRibbon__image { height: 30px; }
+
+body.zuvia-theme header nav[aria-expanded='true'] {
+  min-height: 0;
+  overflow: visible;
+  padding: 0;
+  height: auto;
+}
+
+body.zuvia-theme .checkout-shipping-actions-panel #btn-continue { background: var(--main-accent-color); border-color: var(--main-accent-color); color: #fff; }
+body.zuvia-theme main .cart .cart-checkout-btn { background: var(--main-accent-color); }
+body.zuvia-theme main .cart .cart-checkout-btn:hover { background: #463da0; box-shadow: 0 4px 16px rgb(87 77 198 / 30%); }
+
+/* Registration, sign-in and order summary: replace the default blue with the Zuvia accent */
+body.zuvia-theme main .create-account .field-wrapper.switch input[type="checkbox"]:checked,
+body.zuvia-theme main .create-account input[type="checkbox"]:checked {
+  background: var(--main-accent-color);
+}
+
+body.zuvia-theme main .create-account .submit-wrapper button,
+body.zuvia-theme main .sign-in .submit-wrapper button {
+  background: var(--main-accent-color);
+  box-shadow: 0 2px 8px rgb(87 77 198 / 20%);
+}
+
+body.zuvia-theme main .create-account .submit-wrapper button:hover,
+body.zuvia-theme main .sign-in .submit-wrapper button:hover {
+  background: #463da0;
+  box-shadow: 0 4px 12px rgb(87 77 198 / 30%);
+}
+
+body.zuvia-theme main .sign-in {
+  --form-button-background-color: var(--main-accent-color);
+  --form-button-background-hover-color: #463da0;
+}
+
+body.zuvia-theme main .sign-in input[type="text"]:focus,
+body.zuvia-theme main .sign-in input[type="email"]:focus,
+body.zuvia-theme main .sign-in input[type="password"]:focus {
+  border-color: var(--main-accent-color);
+  box-shadow: 0 0 0 3px rgb(87 77 198 / 15%);
+}
+
+body.zuvia-theme main .sign-in .create-account-link {
+  border-color: var(--main-accent-color);
+  color: var(--main-accent-color);
+}
+
+body.zuvia-theme main .sign-in .create-account-link:hover {
+  background: var(--main-accent-color);
+  color: #fff;
+  box-shadow: 0 2px 8px rgb(87 77 198 / 20%);
+}
+
+body.zuvia-theme main .order-summary .order-summary-btn-confirm {
+  background: var(--main-accent-color);
+}
+
+body.zuvia-theme main .order-summary .order-summary-btn-confirm:hover {
+  background: #463da0;
+}

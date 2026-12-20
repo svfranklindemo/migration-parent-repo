@@ -98,6 +98,10 @@
           {
             "name": "Expnews Theme",
             "value": "expnews-theme"
+          },
+          {
+            "name": "Zuvia Theme",
+            "value": "zuvia-theme"
           }
         ]
       },

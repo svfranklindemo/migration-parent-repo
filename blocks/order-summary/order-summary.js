@@ -140,6 +140,7 @@ function buildCartItem(product) {
     category.className = "order-summary-item-category";
     category.textContent = product.category
       .replace(/luma:|lumaproducts:/g, "")
+      .replace(/zuvia:/gi, "")
       .replace(/\//g, " / ")
       .replace(/\b\w/g, (l) => l.toUpperCase());
     details.appendChild(category);

@@ -578,6 +578,7 @@ function buildRecommendationCard(item, isAuthor) {
   // Format category: remove "luma:" or "Lumaproducts:", replace commas with slashes, uppercase
   cat.textContent = categoryText
     .replace(/^(luma:|lumaproducts:)/gi, "") // Remove luma/lumaproducts prefix (case-insensitive)
+    .replace(/zuvia:/gi, "") // Remove Zuvia prefix (all occurrences)
     .replace(/\//g, " / ") // Replace slashes with /
     .toUpperCase(); // Convert to uppercase
   const title = document.createElement("h3");

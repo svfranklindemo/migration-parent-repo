@@ -111,7 +111,9 @@ function buildCard(item, isAuthor, redirectUrl = "", enableAddToCart = false, ad
   meta.className = "cpl-card-meta";
   const cat = document.createElement("p");
   cat.className = "cpl-card-category";
+  // Zuvia collection tags (zuvia:collection/*) only group products for seasonal pages; never display them.
   cat.textContent = category
+    .filter((catValue) => !/^zuvia:collection\//i.test(catValue))
     .map((catValue) => normalizeCategoryValue(catValue).replace(/\//g, " / "))
     .filter(Boolean)
     .join(" / ");
@@ -125,6 +127,7 @@ function buildCard(item, isAuthor, redirectUrl = "", enableAddToCart = false, ad
 
   if (enableAddToCart && productId) {
     const formattedCategory = category
+      .filter((catValue) => !/^zuvia:collection\//i.test(catValue))
       .map((catValue) => normalizeCategoryValue(catValue).replace(/\//g, " / "))
       .join(", ");
     const cartImageUrl = isAuthor ? imgData?._authorUrl : imgData?._publishUrl;
