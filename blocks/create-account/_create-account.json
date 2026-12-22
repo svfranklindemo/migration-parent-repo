@@ -64,6 +64,10 @@
             {
               "name": "Exp News",
               "value": "expnews"
+            },
+            {
+              "name": "Zuvia",
+              "value": "zuvia"
             }
           ]
         },

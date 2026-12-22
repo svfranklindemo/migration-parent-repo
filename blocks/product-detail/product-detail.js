@@ -93,11 +93,20 @@ async function fetchProductDetail(path, sku, isAuthor, endpointKey) {
     const dataValues = Object.values(json?.data || {});
     const items = dataValues.length > 0 ? dataValues[0]?.items || [] : [];
     
-    return items.length > 0 ? items[0] : null;
+    return items.length > 0 ? withoutCollectionTags(items[0]) : null;
   } catch (e) {
     console.error("Product Detail: fetch error", e);
     return null;
   }
+}
+
+/**
+ * Zuvia collection tags (zuvia:collection/*) only group products for seasonal pages;
+ * drop them so they never show as a category or drive recommendations.
+ */
+function withoutCollectionTags(item) {
+  if (!item || !Array.isArray(item.category)) return item;
+  return { ...item, category: item.category.filter((c) => !/^zuvia:collection\//i.test(c)) };
 }
 
 /**
@@ -128,7 +137,7 @@ async function fetchAllProducts(path, isAuthor, endpointKey) {
     const items = dataValues.length > 0 ? dataValues[0]?.items || [] : [];
     
     // We still keep item.sku || item.id here because the *returned* Bodea JSON only has 'id'
-    const filtered = items.filter((item) => item && (item.sku || item.id));
+    const filtered = items.filter((item) => item && (item.sku || item.id)).map(withoutCollectionTags);
     return filtered;
   } catch (e) {
     console.error("Product Detail: fetch all products error", e);

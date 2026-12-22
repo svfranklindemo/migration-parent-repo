@@ -11,6 +11,8 @@ import { syncFormDataLayer, DEFAULT_FORM_FIELD_MAP, attachLiveFormSync, submitTo
 import { normalizeAemPath } from "../../scripts/scripts.js";
 
 const DEFAULT_SUCCESS_TOAST_MESSAGE = 'Thank you for joining WKND Fly Club. Check your email, new exciting travels are ahead of you!';
+// Zuvia pages join Zuvia Circle, not the WKND Fly Club
+const programName = () => (document.body.classList.contains('zuvia-theme') ? 'Zuvia Circle' : 'WKND Fly Club');
 
 function normalizeVariant(value) {
   return String(value || "default").trim().toLowerCase();
@@ -210,7 +212,7 @@ export default async function decorate(block) {
                   name: 'consent',
                   fieldType: 'checkbox',
                   label: {
-                    value: 'I want to join WKND Fly Club and I have read and understand the Privacy and Cookies Policy. I want to receive personalized communication by email.',
+                    value: `I want to join ${programName()} and I have read and understand the Privacy and Cookies Policy. I want to receive personalized communication by email.`,
                   },
                   enum: ['true'],
                   type: 'string',
