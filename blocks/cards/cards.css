@@ -180,8 +180,22 @@
   text-align: center;
 }
 
-.cards > ul > li.icon-cards img {
-  min-height: 100px;
+/* The image is a small centred icon: natural size, never taller than 120px */
+.cards > ul > li.icon-cards .cards-card-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: unset;
+}
+
+.cards > ul > li.icon-cards .cards-card-image img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  min-height: unset;
+  max-height: 120px;
+  aspect-ratio: auto;
+  object-fit: contain;
 }
 
 /* Card Image Top */
@@ -565,7 +579,7 @@ body.securbank-theme .cards > ul > li.teaser-card .cards-card-body {
   .cards-container .cards-wrapper {
     padding: 0 5%;
   }
-  .cards-container .cards-wrapper .cards > ul > li img {
+  .cards-container .cards-wrapper .cards > ul > li:not(:where(.icon-cards)) img {
     min-height: initial;
     max-height: initial;
   }
