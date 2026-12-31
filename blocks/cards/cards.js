@@ -115,7 +115,8 @@ export default function decorate(block) {
 
     const link = getCell(5);
     const selectable = getCell(6);
-    const alignment = (getCell(7) || 'left').toLowerCase();
+    const authoredAlignment = getCell(7).toLowerCase();
+    const alignment = authoredAlignment || 'left';
     const buttonEventType = getConfigValue('buttoneventtype', 9);
     // Read custom styles by data-aue-prop so it works regardless of column order (UE authoring)
     // customStyles is at index 10 (backgroundcolor occupies index 9)
@@ -139,6 +140,8 @@ export default function decorate(block) {
     }
 
     li.classList.add(`cards-card--alignment-${alignment}`);
+    // set only when the author picked a value, so styles with their own default can tell
+    if (authoredAlignment) li.classList.add('cards-card--alignment-set');
     if (selectable.toLowerCase() === 'true') li.classList.add('cards-card--selectable');
     if (link && !isHexColor(link)) {
       li.dataset.sectionLink = link;

@@ -171,12 +171,12 @@
 
 
 
-/* Card Icon Cards – centered text, smaller image min-height */
-.cards > ul > li.icon-cards .cards-card-body h1,
-.cards > ul > li.icon-cards .cards-card-body h2,
-.cards > ul > li.icon-cards .cards-card-body h3,
-.cards > ul > li.icon-cards .cards-card-body h4,
-.cards > ul > li.icon-cards .cards-card-body p {
+/* Card Icon Cards – centered text unless the author picked an alignment, smaller image min-height */
+.cards > ul > li.icon-cards:not(:where(.cards-card--alignment-set)) .cards-card-body h1,
+.cards > ul > li.icon-cards:not(:where(.cards-card--alignment-set)) .cards-card-body h2,
+.cards > ul > li.icon-cards:not(:where(.cards-card--alignment-set)) .cards-card-body h3,
+.cards > ul > li.icon-cards:not(:where(.cards-card--alignment-set)) .cards-card-body h4,
+.cards > ul > li.icon-cards:not(:where(.cards-card--alignment-set)) .cards-card-body p {
   text-align: center;
 }
 
